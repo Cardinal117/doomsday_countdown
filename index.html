@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>doomsday_countdown</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap');
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: #111;
+    }
+
+    .drop-shadow-glow {
+      filter: drop-shadow(0 0 30px #ff0000);
+    }
+
+    .number-glow {
+      text-shadow:
+        0 0 4px rgba(255, 0, 0, 0.6),
+        0 0 8px rgba(255, 0, 0, 0.35),
+        4px 4px 0 rgba(136, 0, 0, 0.25);
+      letter-spacing: 0.05em;
+    }
+
+    .animate-slide-up {
+      animation: slideUp 0.7s ease-out forwards;
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(100%);
+      }
+
+      to {
+        transform: translateY(0);
+      }
+    }
+
+    .shake {
+      animation: shake 0.6s cubic-bezier(.36, .07, .19, .97) both;
+    }
+
+    @keyframes shake {
+
+      10%,
+      90% {
+        transform: translate3d(-12px, 0, 0);
+      }
+
+      20%,
+      80% {
+        transform: translate3d(24px, 0, 0);
+      }
+
+      30%,
+      50%,
+      70% {
+        transform: translate3d(-24px, 0, 0);
+      }
+
+      40%,
+      60% {
+        transform: translate3d(24px, 0, 0);
+      }
+    }
+
+    .flash {
+      animation: flash 1.2s infinite;
+    }
+
+    @keyframes flash {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.7;
+      }
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.15;
+      }
+
+      90% {
+        opacity: 0.15;
+      }
+
+      100% {
+        transform: translateY(-150px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    .animate-float {
+      animation: float linear infinite;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
